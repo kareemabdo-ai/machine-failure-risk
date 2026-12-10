@@ -1,0 +1,1 @@
+{"columns": ["Air_temperature_K", "Process_temperature_K", "Rotational_speed_rpm", "Torque_Nm", "Tool_wear_min", "temp_diff", "power", "Type_L", "Type_M"], "threshold": 0.03}
